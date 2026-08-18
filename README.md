@@ -1,4 +1,4 @@
-<br>****World Airline Group Inc.
+****World Airline Group Inc.
 <br>世界航空集团股份有限公司****
 <br>[www.wag.ltd](https://www.wag.ltd)
 <br>****Airlines (China) Limited
